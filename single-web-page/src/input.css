@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@layer components{
+
+    body{
+        padding-left:10px; 
+        padding-right:10px;       
+    }
+    .heading{
+        font-family: "Brush Script MT", "Lucida Handwriting", cursive;
+        font-style: italic;
+        font-size: 1.5rem;
+        text-align: center;
+        margin-bottom: 8px;
+    }
+    .nav-container{
+        @apply bg-blue-100 h-12 w-full flex justify-around items-center;
+    }
+    .nav-section{
+        @apply h-12 w-30 flex justify-center items-center rounded-4xl hover:bg-blue-400 hover:text-stone-900;
+    }
+    .nav-active{
+        @apply h-12 w-30 flex justify-center items-center rounded-4xl bg-blue-400 text-stone-900;
+    }
+    .section{
+        @apply scroll-mt-12;
+    }
+    /* home section */
+    .common-heading{
+        font-family: "Brush Script MT", "Lucida Handwriting", cursive;
+        font-style: italic;
+        @apply text-center text-xl
+    }
+    .h-img{
+        @apply h-160 w-full rounded-sm lg:h-220 sm:h-200;
+    }
+    /* blog section*/
+    .cards-container{
+        @apply w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 py-2;
+    }
+    .cards-wrap{
+        @apply h-full w-full bg-amber-50 border-1 border-blue-700 my-1;
+    }
+    .card-center{
+        @apply flex items-center overflow-hidden flex-col;
+    }
+    .card-img{
+        @apply h-75 w-200 p-3 object-cover;
+    }
+    .card-h1{
+        @apply text-3xl mb-3 pl-2;
+    }
+    .card-p{
+        @apply text-center mb-5 mr-1.5 ml-1.5;
+    }
+    .card-btn{
+        @apply mb-5 h-8 w-50 rounded-2xl bg-rose-500 hover:bg-rose-600 text-white;
+    }
+    /* About us */
+    .aboutus-container{
+        @apply grid grid-cols-2
+    }
+    .aboutus-img{
+        @apply h-212 w-212 rounded-full border-4 border-blue-300
+    }
+    .aboutus-content{
+        @apply flex items-center flex-col;
+    }
+    .aboutus-h1{
+        font-family: "Brush Script MT", "Lucida Handwriting", cursive;
+        font-style: italic;
+        @apply text-center text-5xl mt-80 mb-1 text-blue-700; 
+    }
+    .aboutus-h2{
+        font-family: "Brush Script MT", "Lucida Handwriting", cursive;
+        font-style: italic;
+        @apply text-3xl mb-1 text-blue-800;
+    }
+    .aboutus-p{
+        font-family: "Brush Script MT", "Lucida Handwriting", cursive;
+        font-style: italic;
+        @apply text-lg mb-1 text-blue-900;
+    }
+    /*  Contact us */
+    .extra{
+        @apply my-52 ;
+    }
+    .contactus-container{
+        @apply flex justify-center items-center flex-col pt-5;
+    }
+    .input-field{
+        @apply h-16 w-100 bg-blue-200 rounded-4xl p-5 m-4;
+    }
+    .contact-btn{
+        @apply h-16 w-100 bg-blue-400 rounded-4xl my-4
+    }
+    /* footer */
+    .footer{
+        font-family: "Brush Script MT", "Lucida Handwriting", cursive;
+        font-style: italic;
+        @apply h-10 w-full bg-gray-800 flex justify-center items-center text-amber-100;
+    }
+}
